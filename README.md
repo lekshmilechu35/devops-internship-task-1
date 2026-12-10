@@ -1,4 +1,4 @@
-# DevOps Internship – Task 1
+#ELevate Labs DevOps Internship – Task 1
 ## CI/CD Pipeline Using GitHub Actions and Docker
 
 ### Project Overview
@@ -136,5 +136,5 @@ This project provided practical experience in version control, automated testing
 
 ---
 
-**Author:** Lekshmi A  
-**Project:** DevOps Internship – Task 1
+**Name:** Lekshmi A  
+**Project:** Elevate Labs DevOps Internship – Task 1
