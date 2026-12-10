@@ -1,0 +1,12 @@
+{
+  "name": "devops-internship-task-1",
+  "version": "1.0.0",
+  "description": "CI/CD pipeline using GitHub Actions and Docker",
+  "main": "app.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
